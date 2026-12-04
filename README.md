@@ -45,11 +45,11 @@
 <h3>Recent Github Activity ⚡</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#10](https://github.com/RussellDash332/CS2030/pull/10#issuecomment-7258964521) in [RussellDash332/CS2030](https://github.com/RussellDash332/CS2030)
-2. ❗ Opened issue [#526](https://github.com/kattis-problems/issue-tracker/issues/526) in [kattis-problems/issue-tracker](https://github.com/kattis-problems/issue-tracker)
-3. 🗣 Commented on [#521](https://github.com/kattis-problems/issue-tracker/issues/521#issuecomment-6793426674) in [kattis-problems/issue-tracker](https://github.com/kattis-problems/issue-tracker)
-4. ❗ Opened issue [#520](https://github.com/kattis-problems/issue-tracker/issues/520) in [kattis-problems/issue-tracker](https://github.com/kattis-problems/issue-tracker)
-5. ❗ Opened issue [#515](https://github.com/kattis-problems/issue-tracker/issues/515) in [kattis-problems/issue-tracker](https://github.com/kattis-problems/issue-tracker)
+1. 🗣 Commented on [#3](https://github.com/RussellDash332/CS2040/pull/3#issuecomment-7384543366) in [RussellDash332/CS2040](https://github.com/RussellDash332/CS2040)
+2. 🗣 Commented on [#10](https://github.com/RussellDash332/CS2030/pull/10#issuecomment-7258964521) in [RussellDash332/CS2030](https://github.com/RussellDash332/CS2030)
+3. ❗ Opened issue [#526](https://github.com/kattis-problems/issue-tracker/issues/526) in [kattis-problems/issue-tracker](https://github.com/kattis-problems/issue-tracker)
+4. 🗣 Commented on [#521](https://github.com/kattis-problems/issue-tracker/issues/521#issuecomment-6793426674) in [kattis-problems/issue-tracker](https://github.com/kattis-problems/issue-tracker)
+5. ❗ Opened issue [#520](https://github.com/kattis-problems/issue-tracker/issues/520) in [kattis-problems/issue-tracker](https://github.com/kattis-problems/issue-tracker)
 <!--END_SECTION:activity-->
 
 <h3>Singapore's Weather ⛅</h3>
